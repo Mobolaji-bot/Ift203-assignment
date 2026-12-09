@@ -1,0 +1,8 @@
+{
+  "name": "Kunsthalle Klang",
+  "description": "Exhibition monograph, acoustic architecture archive, and symposium registration for Kunsthalle Klang in Vienna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
